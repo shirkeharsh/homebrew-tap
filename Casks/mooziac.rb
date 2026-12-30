@@ -1,6 +1,6 @@
 cask "mooziac" do
   version "2.0.0"
-  sha256 "43292d48fe30ac7351a84db440ba2d1ed6c4eaabbd6da3e08b2036ddd01d9281"
+  sha256 "a8048b8b7137703b52ce5e0f76b32d77c60e0526d30eed749ce499c0fc94b456"
 
   url "https://github.com/shirkeharsh/mooziac/releases/download/v#{version}/Mooziac.dmg"
   name "Mooziac"
